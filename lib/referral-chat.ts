@@ -15,7 +15,7 @@ export const isReferralCode = (code: string) => /^[A-Za-z0-9-]{3,50}$/.test(code
  */
 export function referralChat(code: string) {
   const text = encodeURIComponent(
-    `Hello! I would like to learn more about Speak French Fast Academy and how to enrol.\n\nMy referral code is: ${code}.`
+    `Hello! I would like to learn more about Speak French Fast Academy and how to enroll.\n\nMy referral code is: ${code}.`
   );
   return {
     /** Works everywhere; WhatsApp's own page opens when the app can't. */
